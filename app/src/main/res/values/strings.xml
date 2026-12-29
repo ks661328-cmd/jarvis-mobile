@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Jarvis Mobile</string>
+    <string name="accessibility_service_label">Jarvis Screen Automation</string>
+    <string name="accessibility_service_description">Allows Jarvis to read screen elements, scroll, go back/home, and tap approved buttons when you speak a command. Sensitive actions (UPI payments, delete, uninstall, OTP, reset) are strictly blocked until you approve with confirmation or biometrics.</string>
+    <string name="notification_listener_label">Jarvis Notification Reader</string>
+</resources>
